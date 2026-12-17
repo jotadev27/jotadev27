@@ -64,9 +64,9 @@ status:   Open to Collaborate</code></pre>
 
 <div align="center">
 
-<img height="48" alt="Python, C#, TypeScript, JavaScript, Kotlin, Java, C, PHP, HTML, CSS" src="https://skillicons.dev/icons?i=python,cs,ts,js,kotlin,java,c,php,html,css&perline=10&theme=dark" /><br/>
-<img height="48" alt="React, Vite, Tailwind CSS, Bootstrap, Node.js, .NET, Flask, FastAPI" src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap,nodejs,dotnet,flask,fastapi&perline=8&theme=dark" />&nbsp;<img height="48" alt="Android, Jetpack Compose, Jira" src="https://go-skill-icons.vercel.app/api/icons?i=android,jetpackcompose,jira&perline=3&theme=dark" /><br/>
-<img height="48" alt="PostgreSQL, MySQL, MongoDB, Docker, AWS, Git, GitHub" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,aws,git,github&perline=7&theme=dark" />&nbsp;<img height="48" alt="SQL Server, Power BI, Excel" src="https://go-skill-icons.vercel.app/api/icons?i=sqlserver,pbi,excel&perline=3&theme=dark" /><br/>
+<img height="48" alt="Python, C#, TypeScript, JavaScript, Kotlin, Java, C, PHP, HTML, CSS, Rust, Go" src="https://skillicons.dev/icons?i=python,cs,ts,js,kotlin,java,c,php,html,css,rust,go&perline=12&theme=dark" /><br/>
+<img height="48" alt="React, Vite, Tailwind CSS, Bootstrap, Node.js, .NET, Flask, FastAPI" src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap,nodejs,dotnet,flask,fastapi&perline=8&theme=dark" />&nbsp;<img height="48" alt="Android" src="./src/icons/android.svg" />&nbsp;<img height="48" alt="Jetpack Compose" src="./src/icons/jetpackcompose.svg" />&nbsp;<img height="48" alt="Jira" src="./src/icons/jira.svg" /><br/>
+<img height="48" alt="PostgreSQL, MySQL, MongoDB, Docker, AWS, Git, GitHub" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,aws,git,github&perline=7&theme=dark" />&nbsp;<img height="48" alt="SQL Server" src="./src/icons/sqlserver.svg" />&nbsp;<img height="48" alt="Power BI" src="./src/icons/powerbi.svg" />&nbsp;<img height="48" alt="Excel" src="./src/icons/excel.svg" /><br/>
 <img height="48" alt="VS Code, Visual Studio, Android Studio, Postman, Figma, Photoshop, Linux, Windows, macOS" src="https://skillicons.dev/icons?i=vscode,visualstudio,androidstudio,postman,figma,photoshop,linux,windows,apple&perline=9&theme=dark" />
 
 </div>
